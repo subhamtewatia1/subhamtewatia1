@@ -2,12 +2,15 @@
 
 **Full-Stack Developer (MERN) · MCA in AI & ML · Gurugram, India**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-subhamtewatia1.github.io-6ff3c4?style=for-the-badge&logo=githubpages&logoColor=black)](https://subhamtewatia1.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-subhamtewatia001-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subhamtewatia001)
+
 I build fast, privacy-first web and desktop products — from React front ends and Node/Rust APIs to WebAssembly that runs heavy work directly in the browser. I like shipping things end to end: requirements, architecture, implementation, deployment and SEO.
 
 - 🔭 Currently building **[Toolmunch](https://toolmunch.com)**, **Planar** and **MacSpace**
 - 💼 Software development at **Wilyer** — shipping product features end to end, from requirement to release
 - 🎓 MCA (AI & ML), K.R. Mangalam University · BCA (Data Analytics), GD Goenka University
 - 🤝 Open to full-time roles — on-site, hybrid or remote
+- 🌐 Portfolio: **[subhamtewatia1.github.io](https://subhamtewatia1.github.io)**, a 3D interactive site built with Three.js
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/subhamtewatia001) or at subhamtewatia2@gmail.com
 
 ---
