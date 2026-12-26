@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:000000,45:17171a,100:5a5a62&fontColor=ffffff" />
-<source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:ffffff,45:e9e9ec,100:9a9aa3&fontColor=0b0b0c" />
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:000000,45:17171a,100:5a5a62&fontColor=ffffff" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:000000,50:26262a,100:8e8e96&fontColor=ffffff" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
 
 **Full-Stack Developer · MCA in AI & ML · Gurugram, India**
 
@@ -14,11 +10,7 @@
 <a href="https://toolmunch.com"><img src="https://img.shields.io/badge/Toolmunch-1000_free_tools-0b0b0c?style=for-the-badge&labelColor=5a5a62" alt="Toolmunch" /></a>
 
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=0b0b0c&border=3a3a3f&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" />
-<source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=ffffff&border=d0d0d5&stroke=d0d0d5&ring=0b0b0c&fire=0b0b0c&currStreakNum=0b0b0c&sideNums=0b0b0c&currStreakLabel=0b0b0c&sideLabels=3a3a3f&dates=6b6b73" />
 <img src="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=0b0b0c&border=3a3a3f&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" alt="GitHub streak" />
-</picture>
 
 </div>
 
