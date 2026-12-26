@@ -28,6 +28,12 @@ PDF, image, media, text, calculators, developer and AI tools. 920 of them run en
 
 `Astro` `React` `TypeScript` `Rust` `Axum` `MongoDB` `WebAssembly` `Cloudflare`
 
+### Thali · private
+**Restaurant point-of-sale.**
+Billing, QR table ordering and a kitchen screen for restaurants and cafés, with multi-outlet support.
+
+`Rust` `Axum` `Astro` `MongoDB`
+
 ### [Planar](https://github.com/subhamtewatia1/Planar) · live
 **Indoor mapping and wayfinding.**
 Turns a floor plan (PDF, DXF/CAD, SVG, image or GeoJSON) into a live indoor map with a QR code that opens on any phone.
@@ -46,38 +52,7 @@ Citizens report local issues with photos and location; authorities assign and re
 
 `React` `Node.js` `Express` `MongoDB` `Leaflet`
 
-### Thali · private
-**Restaurant point-of-sale.**
-Billing, QR table ordering and a kitchen screen for restaurants and cafés, with multi-outlet support.
-
-`Rust` `Axum` `Astro` `MongoDB`
-
-### Optivex Signage · private
-**Cloud digital signage.**
-Manage screens, media, playlists and schedules for TVs and kiosks from one dashboard.
-
-`Node.js` `JavaScript`
-
-### OPD Queue · private
-**Hospital queue management.**
-Tokens, reception, doctor and test rooms, hall screens and patient phone pages.
-
-`Node.js` `JavaScript`
-
-### RepoFlow · private
-**Repository workflow setup.**
-Paste a GitHub repo link and get CI, deploy and review workflows as a pull request, with a project board and a live activity view.
-
-`Node.js` `GitHub Actions`
-
-### Reva.ai · private
-**Android call assistant.**
-Replies to missed calls by SMS and schedules messages, fully on-device.
-
-`Kotlin` `Android`
-
 ### More
-- **Weblik** — the product site and gateway that brings these apps together
 - **PDF Tools** — one privacy-preserving PDF product shipped on web (Next.js), mobile (React Native) and Android
 - **Voice Command AI** — an agentic macOS assistant using the Claude API with 12 typed tools
 - **Data analytics studies** — [Black Friday Sales](https://github.com/subhamtewatia1/Black_Friday_Sales) · [Heart Disease EDA](https://github.com/subhamtewatia1/Heart_Disease_EDA) · [GDP Analysis](https://github.com/subhamtewatia1/gdp_analysis_project) · [IMDB Data Wrangling](https://github.com/subhamtewatia1/Data_Wrangling_cum__EDA.ipynb)
