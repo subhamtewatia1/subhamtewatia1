@@ -9,53 +9,24 @@
 <a href="mailto:subhamtewatia2@gmail.com"><img src="https://img.shields.io/badge/Email-subhamtewatia2@gmail.com-1c1c1f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3a3a3f" alt="Email" /></a>
 <a href="https://toolmunch.com"><img src="https://img.shields.io/badge/Toolmunch-1000_free_tools-ffffff?style=for-the-badge&labelColor=1c1c1f" alt="Toolmunch" /></a>
 
+
+<img src="https://streak-stats.demolab.com?user=subhamtewatia1&background=0b0b0c&border=3a3a3f&border_radius=10&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" alt="GitHub streak" />
+
 </div>
 
 ## About
 
-I build fast, privacy-first web and desktop products: React front ends, Node and Rust APIs, and WebAssembly that does the heavy work inside the browser, so people's files stay on their own device. I like owning a product end to end — requirements, architecture, implementation, deployment and SEO.
+I build fast, privacy-first web and desktop products, end to end: React front ends, Node and Rust APIs, and WebAssembly that keeps people's files on their own device.
 
-- **Now building** — [Toolmunch](https://toolmunch.com), Thali, [Planar](https://github.com/subhamtewatia1/Planar) and [MacSpace](https://github.com/subhamtewatia1/MacSpace)
-- **Work** — Software development at **Wilyer**, shipping product features from requirement to release
-- **Education** — MCA (AI & ML), K.R. Mangalam University · BCA (Data Analytics), GD Goenka University
-- **Open to** — full-time roles: on-site, hybrid or remote
+**Now** Software development at Wilyer · **Education** MCA (AI & ML), K.R. Mangalam University · **Open to** full-time roles
 
 ## Projects
 
-### [Toolmunch](https://toolmunch.com) · live
-**1000 free online tools in one browser-first suite.**
-PDF, image, media, text, calculators, developer and AI tools. 920 of them run entirely client-side, so files never leave the user's device. Built on Rust → WebAssembly in Web Workers, WebGPU, ffmpeg.wasm and an in-browser PDF editor with Word export, with a Rust + Axum API and 1000+ statically generated pages.
-
-`Astro` `React` `TypeScript` `Rust` `Axum` `MongoDB` `WebAssembly` `Cloudflare`
-
-### Thali · private
-**Restaurant point-of-sale.**
-Billing, QR table ordering and a kitchen screen for restaurants and cafés, with multi-outlet support.
-
-`Rust` `Axum` `Astro` `MongoDB`
-
-### [Planar](https://github.com/subhamtewatia1/Planar) · live
-**Indoor mapping and wayfinding.**
-Turns a floor plan (PDF, DXF/CAD, SVG, image or GeoJSON) into a live indoor map with a QR code that opens on any phone.
-
-`React` `Vite` `Leaflet` `Node.js` `pdf.js`
-
-### [MacSpace](https://github.com/subhamtewatia1/MacSpace) · commercial
-**Native macOS cleanup and maintenance app.**
-Smart scan, space lens, clean uninstaller, secure shredder and a live system monitor, with a safety layer that prevents unsafe deletions.
-
-`Swift` `SwiftUI` `macOS`
-
-### Jan Vanni
-**Civic complaint redressal platform.**
-Citizens report local issues with photos and location; authorities assign and resolve them on a live map, through role-based dashboards.
-
-`React` `Node.js` `Express` `MongoDB` `Leaflet`
-
-### More
-- **PDF Tools** — one privacy-preserving PDF product shipped on web (Next.js), mobile (React Native) and Android
-- **Voice Command AI** — an agentic macOS assistant using the Claude API with 12 typed tools
-- **Data analytics studies** — [Black Friday Sales](https://github.com/subhamtewatia1/Black_Friday_Sales) · [Heart Disease EDA](https://github.com/subhamtewatia1/Heart_Disease_EDA) · [GDP Analysis](https://github.com/subhamtewatia1/gdp_analysis_project) · [IMDB Data Wrangling](https://github.com/subhamtewatia1/Data_Wrangling_cum__EDA.ipynb)
+- **[Toolmunch](https://toolmunch.com)** · live — 1000 free online tools in the browser; 920 run fully client-side. `Astro` `React` `Rust` `WebAssembly`
+- **Thali** · private — Restaurant point-of-sale with QR table ordering and a kitchen screen. `Rust` `Axum` `Astro`
+- **[Planar](https://github.com/subhamtewatia1/Planar)** · live — Turns a floor plan into a live indoor map with a QR code. `React` `Leaflet` `Node.js`
+- **[MacSpace](https://github.com/subhamtewatia1/MacSpace)** · commercial — Native macOS cleanup and maintenance app. `Swift` `SwiftUI`
+- **Jan Vanni** — Civic complaint platform with a live map and role-based dashboards. `React` `Node.js` `MongoDB`
 
 ## Tech stack
 
@@ -69,18 +40,10 @@ Citizens report local issues with photos and location; authorities assign and re
 <tr><td><b>Deploy</b></td><td><img src="https://img.shields.io/badge/Cloudflare%20Pages-1c1c1f?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages" /> <img src="https://img.shields.io/badge/Render-1c1c1f?style=flat-square&logo=render&logoColor=white" alt="Render" /> <img src="https://img.shields.io/badge/GitHub%20Actions-1c1c1f?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Docker-1c1c1f?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></td></tr>
 </table>
 
-## GitHub activity
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=subhamtewatia1&background=0b0b0c&border=3a3a3f&border_radius=10&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" alt="GitHub streak" />
-</div>
-
 ---
 
 <div align="center">
 
 <i>Building software that respects people's data.</i>
-
-<a href="https://www.linkedin.com/in/subhamtewatia001">LinkedIn</a> · <a href="https://subhamtewatia1.github.io">Portfolio</a> · <a href="mailto:subhamtewatia2@gmail.com">Email</a>
 
 </div>
