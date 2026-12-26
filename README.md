@@ -1,16 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&color=0:0b0b0c,55:c93a08,100:ff5a1f&text=Subham%20Tewatia&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=60&descSize=18" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:000000,45:17171a,100:5a5a62&fontColor=ffffff" />
+<source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:ffffff,45:e9e9ec,100:9a9aa3&fontColor=0b0b0c" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&text=Subham%20Tewatia&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=58&descSize=18&color=0:000000,45:17171a,100:5a5a62&fontColor=ffffff" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
+</picture>
 
 **Full-Stack Developer · MCA in AI & ML · Gurugram, India**
 
-<a href="https://subhamtewatia1.github.io"><img src="https://img.shields.io/badge/Portfolio-subhamtewatia1.github.io-ffffff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1c1c1f" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/subhamtewatia001"><img src="https://img.shields.io/badge/LinkedIn-subhamtewatia001-1c1c1f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3a3a3f" alt="LinkedIn" /></a>
-<a href="mailto:subhamtewatia2@gmail.com"><img src="https://img.shields.io/badge/Email-subhamtewatia2@gmail.com-1c1c1f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3a3a3f" alt="Email" /></a>
-<a href="https://toolmunch.com"><img src="https://img.shields.io/badge/Toolmunch-1000_free_tools-ffffff?style=for-the-badge&labelColor=1c1c1f" alt="Toolmunch" /></a>
+<a href="https://subhamtewatia1.github.io"><img src="https://img.shields.io/badge/Portfolio-subhamtewatia1.github.io-0b0b0c?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=5a5a62" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/subhamtewatia001"><img src="https://img.shields.io/badge/LinkedIn-subhamtewatia001-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5a5a62" alt="LinkedIn" /></a>
+<a href="mailto:subhamtewatia2@gmail.com"><img src="https://img.shields.io/badge/Email-subhamtewatia2@gmail.com-0b0b0c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=5a5a62" alt="Email" /></a>
+<a href="https://toolmunch.com"><img src="https://img.shields.io/badge/Toolmunch-1000_free_tools-0b0b0c?style=for-the-badge&labelColor=5a5a62" alt="Toolmunch" /></a>
 
 
-<img src="https://streak-stats.demolab.com?user=subhamtewatia1&background=0b0b0c&border=3a3a3f&border_radius=10&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" alt="GitHub streak" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=0b0b0c&border=3a3a3f&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" />
+<source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=ffffff&border=d0d0d5&stroke=d0d0d5&ring=0b0b0c&fire=0b0b0c&currStreakNum=0b0b0c&sideNums=0b0b0c&currStreakLabel=0b0b0c&sideLabels=3a3a3f&dates=6b6b73" />
+<img src="https://streak-stats.demolab.com?user=subhamtewatia1&border_radius=10&background=0b0b0c&border=3a3a3f&stroke=3a3a3f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9cf&dates=8b8b93" alt="GitHub streak" />
+</picture>
 
 </div>
 
