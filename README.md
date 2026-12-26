@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:000000,60:1c1c1f,100:3a3a3f&text=Subham%20Tewatia&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=60&descSize=18" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&animation=fadeIn&color=0:0b0b0c,55:c93a08,100:ff5a1f&text=Subham%20Tewatia&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Rust%20%C2%B7%20WebAssembly&descAlignY=60&descSize=18" alt="Subham Tewatia — Full-Stack Developer" width="100%" />
 
 **Full-Stack Developer · MCA in AI & ML · Gurugram, India**
 
