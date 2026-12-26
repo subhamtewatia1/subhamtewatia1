@@ -15,64 +15,69 @@
 
 I build fast, privacy-first web and desktop products: React front ends, Node and Rust APIs, and WebAssembly that does the heavy work inside the browser, so people's files stay on their own device. I like owning a product end to end — requirements, architecture, implementation, deployment and SEO.
 
-- **Now building** — [Toolmunch](https://toolmunch.com), [Planar](https://github.com/subhamtewatia1/Planar) and [MacSpace](https://github.com/subhamtewatia1/MacSpace)
+- **Now building** — [Toolmunch](https://toolmunch.com), Thali, [Planar](https://github.com/subhamtewatia1/Planar) and [MacSpace](https://github.com/subhamtewatia1/MacSpace)
 - **Work** — Software development at **Wilyer**, shipping product features from requirement to release
 - **Education** — MCA (AI & ML), K.R. Mangalam University · BCA (Data Analytics), GD Goenka University
 - **Open to** — full-time roles: on-site, hybrid or remote
 
-## Featured projects
+## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Toolmunch](https://toolmunch.com) · live
+**1000 free online tools in one browser-first suite.**
+PDF, image, media, text, calculators, developer and AI tools. 920 of them run entirely client-side, so files never leave the user's device. Built on Rust → WebAssembly in Web Workers, WebGPU, ffmpeg.wasm and an in-browser PDF editor with Word export, with a Rust + Axum API and 1000+ statically generated pages.
 
-### [Toolmunch](https://toolmunch.com)
-**1000 free online tools in one browser-first suite**
+`Astro` `React` `TypeScript` `Rust` `Axum` `MongoDB` `WebAssembly` `Cloudflare`
 
-PDF, image, media, text, calculators, developer and AI tools. **920 run entirely client-side**, so files never leave the user's device.
+### [Planar](https://github.com/subhamtewatia1/Planar) · live
+**Indoor mapping and wayfinding.**
+Turns a floor plan (PDF, DXF/CAD, SVG, image or GeoJSON) into a live indoor map with a QR code that opens on any phone.
 
-Rust → WebAssembly in Web Workers, WebGPU shaders, ffmpeg.wasm, tesseract.js OCR, an in-browser PDF editor with Word export, a Rust + Axum API, 1000+ statically generated Astro pages and a full SEO architecture.
+`React` `Vite` `Leaflet` `Node.js` `pdf.js`
 
-`Astro` `React` `TypeScript` `Rust` `Axum` `MongoDB` `WebAssembly` `WebGPU` `Cloudflare`
+### [MacSpace](https://github.com/subhamtewatia1/MacSpace) · commercial
+**Native macOS cleanup and maintenance app.**
+Smart scan, space lens, clean uninstaller, secure shredder and a live system monitor, with a safety layer that prevents unsafe deletions.
 
-</td>
-<td width="50%" valign="top">
-
-### [Planar](https://github.com/subhamtewatia1/Planar)
-**Indoor mapping and wayfinding**
-
-Turns a floor plan (PDF, DXF/CAD, SVG, image or GeoJSON) into a live indoor map with a QR code that opens on any phone. Parsing, room detection and scaling all happen in the browser.
-
-`React` `Vite` `Leaflet` `Node.js` `pdf.js` `dxf-parser` `GeoJSON`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [MacSpace](https://github.com/subhamtewatia1/MacSpace)
-**Native macOS cleanup app**
-
-Smart scan, space lens, clean uninstaller, secure shredder, launch-item manager and a live system monitor in the menu bar and widgets. A safety-guard layer prevents unsafe deletions; Pro licences are Ed25519-signed and verified offline.
-
-`Swift` `SwiftUI` `Ed25519` `macOS`
-
-</td>
-<td width="50%" valign="top">
+`Swift` `SwiftUI` `macOS`
 
 ### Jan Vanni
-**Civic complaint redressal platform**
+**Civic complaint redressal platform.**
+Citizens report local issues with photos and location; authorities assign and resolve them on a live map, through role-based dashboards.
 
-Citizens report local issues with photos and location; authorities assign and resolve them on a live map. Five role-based dashboards, audit logs, notifications and PDF reports, secured with JWT, Google OAuth, rate limiting and input sanitisation.
+`React` `Node.js` `Express` `MongoDB` `Leaflet`
 
-`React` `Node.js` `Express` `MongoDB` `JWT` `Leaflet`
+### Thali · private
+**Restaurant point-of-sale.**
+Billing, QR table ordering and a kitchen screen for restaurants and cafés, with multi-outlet support.
 
-</td>
-</tr>
-</table>
+`Rust` `Axum` `Astro` `MongoDB`
 
-**Also**
+### Optivex Signage · private
+**Cloud digital signage.**
+Manage screens, media, playlists and schedules for TVs and kiosks from one dashboard.
 
+`Node.js` `JavaScript`
+
+### OPD Queue · private
+**Hospital queue management.**
+Tokens, reception, doctor and test rooms, hall screens and patient phone pages.
+
+`Node.js` `JavaScript`
+
+### RepoFlow · private
+**Repository workflow setup.**
+Paste a GitHub repo link and get CI, deploy and review workflows as a pull request, with a project board and a live activity view.
+
+`Node.js` `GitHub Actions`
+
+### Reva.ai · private
+**Android call assistant.**
+Replies to missed calls by SMS and schedules messages, fully on-device.
+
+`Kotlin` `Android`
+
+### More
+- **Weblik** — the product site and gateway that brings these apps together
 - **PDF Tools** — one privacy-preserving PDF product shipped on web (Next.js), mobile (React Native) and Android
 - **Voice Command AI** — an agentic macOS assistant using the Claude API with 12 typed tools
 - **Data analytics studies** — [Black Friday Sales](https://github.com/subhamtewatia1/Black_Friday_Sales) · [Heart Disease EDA](https://github.com/subhamtewatia1/Heart_Disease_EDA) · [GDP Analysis](https://github.com/subhamtewatia1/gdp_analysis_project) · [IMDB Data Wrangling](https://github.com/subhamtewatia1/Data_Wrangling_cum__EDA.ipynb)
